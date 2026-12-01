@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Profile portrait placeholder for Divyansh">
+  <defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E0B3B"/>
+      <stop offset="100%" stop-color="#110720"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#cardGrad)"/>
+  <circle cx="315" cy="85" r="70" fill="#8B5CF6" opacity="0.25"/>
+  <circle cx="85" cy="315" r="82" fill="#A855F7" opacity="0.18"/>
+  <circle cx="200" cy="155" r="58" fill="url(#accentGrad)" opacity="0.92"/>
+  <path d="M98 340 C98 272 143 236 200 236 C257 236 302 272 302 340" fill="url(#accentGrad)" opacity="0.88"/>
+  <rect x="44" y="344" width="312" height="32" rx="16" fill="#FFFFFF" opacity="0.12" stroke="#C084FC" stroke-opacity="0.35"/>
+  <text x="200" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#E9D5FF">Replace with your photo (assets/images/)</text>
+</svg>

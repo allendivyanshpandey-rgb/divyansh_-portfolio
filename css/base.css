@@ -1,0 +1,414 @@
+/* ==========================================================================
+   BASE.CSS — Design Tokens, Reset, Typography, Layout & Utilities
+   Theme: Cosmic Violet Dark Glassmorphism (inspired by figma-portfolio-ten)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Variables (:root)
+   -------------------------------------------------------------------------- */
+:root {
+  /* Color Palette */
+  --bg-start: #110720;
+  --bg-end: #1A0B2E;
+  --surface-deep: #0F0820;
+  --primary: #8B5CF6;
+  --primary-dark: #7C3AED;
+  --accent: #C084FC;
+  --accent-bright: #A855F7;
+  --text: #FFFFFF;
+  --text-muted: rgba(255, 255, 255, 0.74);
+  --white: #FFFFFF;
+
+  /* Glass Surface & Borders (Dark Violet Glassmorphism) */
+  --glass-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.06) 0%, rgba(139, 92, 246, 0.11) 50%, rgba(255, 255, 255, 0.04) 100%);
+  --glass-bg-strong: linear-gradient(135deg, rgba(255, 255, 255, 0.10) 0%, rgba(139, 92, 246, 0.18) 50%, rgba(255, 255, 255, 0.07) 100%);
+  --glass-bg-fallback: rgba(24, 12, 46, 0.94);
+  --glass-border: rgba(255, 255, 255, 0.13);
+  --glass-border-top: rgba(168, 85, 247, 0.55);
+  --glass-border-subtle: rgba(168, 85, 247, 0.28);
+  --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.16), inset 0 -1px 0 rgba(255, 255, 255, 0.04);
+  --glass-shadow: 0 12px 36px rgba(10, 3, 24, 0.55), 0 0 28px rgba(124, 58, 237, 0.12), var(--glass-highlight);
+  --glass-shadow-hover: 0 20px 48px rgba(88, 28, 135, 0.45), 0 0 36px rgba(168, 85, 247, 0.22), var(--glass-highlight);
+  --glass-blur: blur(18px) saturate(150%);
+
+  /* Feedback Colors */
+  --error: #FCA5A5;
+  --error-bg: rgba(127, 29, 29, 0.55);
+  --success: #86EFAC;
+  --success-bg: rgba(20, 83, 45, 0.55);
+
+  /* Typography */
+  --font-heading: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Type Scale (1.25 ratio) */
+  --text-xs: 0.8rem;       /* 12.8px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-md: 1.125rem;     /* 18px */
+  --text-lg: 1.25rem;      /* 20px */
+  --text-xl: 1.563rem;     /* 25px */
+  --text-2xl: 1.953rem;    /* 31.25px */
+  --text-3xl: 2.441rem;    /* 39px */
+  --text-4xl: 3.052rem;    /* 48.8px */
+
+  /* Spacing Scale (4 / 8 / 16 / 24 / 40 / 64) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 40px;
+  --space-6: 64px;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-card: 16px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --container-max: 1140px;
+  --nav-height: 74px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 260ms var(--ease-out);
+}
+
+/* --------------------------------------------------------------------------
+   2. Reset & Base Elements
+   -------------------------------------------------------------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--text);
+  background: radial-gradient(circle at 20% 18%, rgba(124, 58, 237, 0.22) 0%, transparent 42%),
+              radial-gradient(circle at 82% 75%, rgba(168, 85, 247, 0.16) 0%, transparent 45%),
+              linear-gradient(180deg, var(--bg-start) 0%, #150929 55%, var(--bg-start) 100%);
+  background-attachment: fixed;
+  overflow-x: hidden;
+  position: relative;
+}
+
+img,
+picture,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: #E9D5FF;
+}
+
+/* Accessible Focus Outlines */
+:focus-visible {
+  outline: 2.5px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Headings — Poppins 600-800 */
+h1, h2, h3, h4 {
+  margin: 0;
+  font-family: var(--font-heading);
+  color: var(--text);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: clamp(2.1rem, 4.8vw, var(--text-4xl));
+  font-weight: 700;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 3vw, var(--text-2xl));
+  font-weight: 700;
+}
+
+h3 {
+  font-size: var(--text-lg);
+  font-weight: 600;
+}
+
+h4 {
+  font-size: var(--text-md);
+  font-weight: 600;
+}
+
+p {
+  margin: 0;
+  max-width: 70ch;
+}
+
+ul, ol {
+  margin: 0;
+  padding: 0;
+}
+
+/* --------------------------------------------------------------------------
+   3. Decorative Fixed Radial Glow Orbs
+   -------------------------------------------------------------------------- */
+.bg-orbs {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.bg-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.65;
+}
+
+.bg-orb--one {
+  width: 520px;
+  height: 520px;
+  top: -140px;
+  right: -100px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.42) 0%, rgba(88, 28, 135, 0.14) 68%, transparent 100%);
+}
+
+.bg-orb--two {
+  width: 480px;
+  height: 480px;
+  bottom: 5%;
+  left: -140px;
+  background: radial-gradient(circle, rgba(118, 60, 172, 0.48) 0%, rgba(76, 29, 149, 0.16) 68%, transparent 100%);
+}
+
+.bg-orb--three {
+  width: 380px;
+  height: 380px;
+  top: 42%;
+  right: 14%;
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.28) 0%, rgba(59, 7, 100, 0.10) 68%, transparent 100%);
+}
+
+/* --------------------------------------------------------------------------
+   4. Layout Primitives
+   -------------------------------------------------------------------------- */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--space-3);
+}
+
+main {
+  flex: 1;
+  padding-top: calc(var(--nav-height) + var(--space-5));
+  padding-bottom: var(--space-6);
+}
+
+.section {
+  padding-block: var(--space-5);
+}
+
+.section--tight {
+  padding-block: var(--space-4);
+}
+
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.section-header--row {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.5rem, 3vw, var(--text-2xl));
+  font-weight: 700;
+  color: var(--text);
+}
+
+.section-subtitle {
+  color: var(--text-muted);
+  font-size: var(--text-base);
+  max-width: 62ch;
+}
+
+.page-header {
+  margin-bottom: var(--space-5);
+}
+
+.page-header__eyebrow {
+  display: inline-block;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: var(--space-2);
+}
+
+.page-header__lead {
+  margin-top: var(--space-3);
+  font-size: var(--text-md);
+  color: var(--text-muted);
+  max-width: 64ch;
+}
+
+/* Responsive Grids */
+.grid {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.grid-2 {
+  grid-template-columns: 1fr;
+}
+
+.grid-3 {
+  grid-template-columns: 1fr;
+}
+
+.grid-4 {
+  grid-template-columns: 1fr;
+}
+
+/* --------------------------------------------------------------------------
+   5. Utilities & Accessibility Helpers
+   -------------------------------------------------------------------------- */
+.skip-link {
+  position: absolute;
+  top: -120px;
+  left: var(--space-3);
+  z-index: 200;
+  padding: 10px 18px;
+  background: var(--primary-dark);
+  color: var(--white);
+  font-weight: 600;
+  border-radius: var(--radius-pill);
+  box-shadow: var(--glass-shadow);
+  transition: top var(--transition-fast);
+}
+
+.skip-link:focus {
+  top: var(--space-3);
+  color: var(--white);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.muted {
+  color: var(--text-muted);
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #A855F7 0%, #C084FC 50%, #7C3AED 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.mt-2 { margin-top: var(--space-2); }
+.mt-3 { margin-top: var(--space-3); }
+.mt-4 { margin-top: var(--space-4); }
+.mt-5 { margin-top: var(--space-5); }
+
+/* --------------------------------------------------------------------------
+   6. Media Queries (Mobile-First)
+   -------------------------------------------------------------------------- */
+@media (min-width: 640px) {
+  .container {
+    padding-inline: var(--space-4);
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  .section-header--row {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+
+  .grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

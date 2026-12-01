@@ -1,0 +1,8 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local workspace notes & prompt kit
+data.txt/
+portfolio_website_prompt_kit (1).txt

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Divyansh</title>
+  <meta name="description" content="Explore AI, Web, and Tool projects built by Divyansh including Sunehra Minute and Interview Prep Coach.">
+  <meta property="og:title" content="Projects | Divyansh">
+  <meta property="og:description" content="Filterable showcase of AI apps, web interfaces, and utility tools built by Divyansh.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="projects.html">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="bg-orb bg-orb--one"></div>
+    <div class="bg-orb bg-orb--two"></div>
+    <div class="bg-orb bg-orb--three"></div>
+  </div>
+
+  <header class="site-header" data-site-header>
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">DP</span>
+        <span>Divyansh</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="education.html">Education</a></li>
+        <li><a class="nav-link" href="experience.html">Experience</a></li>
+        <li><a class="nav-link is-active" href="projects.html" aria-current="page">Projects</a></li>
+        <li><a class="nav-link" href="achievements.html">Achievements</a></li>
+        <li><a class="nav-link" href="certifications.html">Certifications</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="btn-primary btn-sm nav-cta" href="contact.html">Hire me</a>
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" data-nav-toggle>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu" data-mobile-menu>
+      <ul class="mobile-menu__list">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="education.html">Education</a></li>
+        <li><a class="nav-link" href="experience.html">Experience</a></li>
+        <li><a class="nav-link is-active" href="projects.html" aria-current="page">Projects</a></li>
+        <li><a class="nav-link" href="achievements.html">Achievements</a></li>
+        <li><a class="nav-link" href="certifications.html">Certifications</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <a class="btn-primary mobile-menu__cta" href="contact.html">Hire me</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container">
+      <header class="page-header hero-enter">
+        <span class="page-header__eyebrow">Proof of skill</span>
+        <h1>Projects</h1>
+        <p class="page-header__lead">
+          A collection of AI applications, responsive web builds, and lightweight developer tools. Filter by category below.
+        </p>
+      </header>
+
+      <section class="section section--tight reveal" aria-labelledby="projects-grid-heading">
+        <h2 id="projects-grid-heading" class="sr-only">Project catalog</h2>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI</button>
+          <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button class="filter-btn" type="button" data-filter="tools" aria-pressed="false">Tools</button>
+        </div>
+
+        <!-- Project Cards Grid -->
+        <div class="grid grid-3">
+          <!-- Project 1: Sunehra Minute -->
+          <article id="sunehra-minute" class="glass-card glass-card--interactive project-card" data-category="ai,web">
+            <div class="project-card__top">
+              <h3>Sunehra Minute</h3>
+              <span class="tag">AI &amp; Web</span>
+            </div>
+            <p class="project-card__desc">
+              AI emergency first-aid guidance app designed for critical moments, providing structured step-by-step actions with Hindi, Hinglish, and English language support.
+            </p>
+            <ul class="chip-list" aria-label="Technologies used">
+              <li class="chip chip--soft">Multilingual AI</li>
+              <li class="chip chip--soft">Prompt Safety</li>
+              <li class="chip chip--soft">HTML / CSS / JS</li>
+            </ul>
+            <div class="project-card__links">
+              <!-- EDIT: Replace with real Live demo and GitHub URLs -->
+              <a class="btn-primary btn-sm" href="https://your-live-demo.example.com/sunehra-minute" target="_blank" rel="noopener noreferrer">Live</a>
+              <a class="btn-ghost btn-sm" href="https://github.com/your-username/sunehra-minute" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- Project 2: Interview Prep Coach -->
+          <article id="interview-prep-coach" class="glass-card glass-card--interactive project-card" data-category="ai,web">
+            <div class="project-card__top">
+              <h3>Interview Prep Coach</h3>
+              <span class="tag">AI &amp; Voice</span>
+            </div>
+            <p class="project-card__desc">
+              AI mock interview application with voice interaction that asks domain-specific questions, transcribes spoken answers, and gives actionable feedback on clarity and structure.
+            </p>
+            <ul class="chip-list" aria-label="Technologies used">
+              <li class="chip chip--soft">Web Speech API</li>
+              <li class="chip chip--soft">LLM Integration</li>
+              <li class="chip chip--soft">Vanilla JS</li>
+            </ul>
+            <div class="project-card__links">
+              <!-- EDIT: Replace with real Live demo and GitHub URLs -->
+              <a class="btn-primary btn-sm" href="https://your-live-demo.example.com/interview-prep-coach" target="_blank" rel="noopener noreferrer">Live</a>
+              <a class="btn-ghost btn-sm" href="https://github.com/your-username/interview-prep-coach" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- Project 3: Placeholder -->
+          <article id="campus-notes-helper" class="glass-card glass-card--interactive project-card" data-category="ai,tools">
+            <div class="project-card__top">
+              <!-- EDIT: Replace placeholder project with your own -->
+              <h3>Campus Notes &amp; Doubt Helper</h3>
+              <span class="tag">AI &amp; Tools</span>
+            </div>
+            <p class="project-card__desc">
+              Study productivity tool that converts lecture notes into concise revision summaries, key formulas, and quick practice quizzes before semester exams.
+            </p>
+            <ul class="chip-list" aria-label="Technologies used">
+              <li class="chip chip--soft">Python</li>
+              <li class="chip chip--soft">Structured Prompts</li>
+              <li class="chip chip--soft">Markdown Export</li>
+            </ul>
+            <div class="project-card__links">
+              <!-- EDIT: Replace with real Live demo and GitHub URLs -->
+              <a class="btn-primary btn-sm" href="https://your-live-demo.example.com/campus-notes" target="_blank" rel="noopener noreferrer">Live</a>
+              <a class="btn-ghost btn-sm" href="https://github.com/your-username/campus-notes-helper" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- Project 4: Placeholder -->
+          <article id="frosted-portfolio" class="glass-card glass-card--interactive project-card" data-category="web">
+            <div class="project-card__top">
+              <!-- EDIT: Replace placeholder project with your own -->
+              <h3>Frosted Blue Design System</h3>
+              <span class="tag">Web</span>
+            </div>
+            <p class="project-card__desc">
+              Zero-dependency static portfolio architecture built in semantic HTML5, layered CSS glassmorphism tokens, and modular vanilla JavaScript.
+            </p>
+            <ul class="chip-list" aria-label="Technologies used">
+              <li class="chip chip--soft">HTML5</li>
+              <li class="chip chip--soft">CSS3 Variables</li>
+              <li class="chip chip--soft">IntersectionObserver</li>
+            </ul>
+            <div class="project-card__links">
+              <!-- EDIT: Replace with real Live demo and GitHub URLs -->
+              <a class="btn-primary btn-sm" href="index.html">Live</a>
+              <a class="btn-ghost btn-sm" href="https://github.com/your-username/divyansh-portfolio" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- Project 5: Placeholder -->
+          <article id="prompt-vault" class="glass-card glass-card--interactive project-card" data-category="tools">
+            <div class="project-card__top">
+              <!-- EDIT: Replace placeholder project with your own -->
+              <h3>Prompt &amp; Snippet Vault</h3>
+              <span class="tag">Tools</span>
+            </div>
+            <p class="project-card__desc">
+              Browser-based utility for organizing reusable system prompts, JSON schemas, and coding snippets with instant search and one-click copy.
+            </p>
+            <ul class="chip-list" aria-label="Technologies used">
+              <li class="chip chip--soft">LocalStorage</li>
+              <li class="chip chip--soft">Vanilla JS</li>
+              <li class="chip chip--soft">Accessible UI</li>
+            </ul>
+            <div class="project-card__links">
+              <!-- EDIT: Replace with real Live demo and GitHub URLs -->
+              <a class="btn-primary btn-sm" href="https://your-live-demo.example.com/prompt-vault" target="_blank" rel="noopener noreferrer">Live</a>
+              <a class="btn-ghost btn-sm" href="https://github.com/your-username/prompt-vault" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- Project 6: AI Voice Agent -->
+          <article id="ai-voice-agent" class="glass-card glass-card--interactive project-card" data-category="ai,web">
+            <div class="project-card__top">
+              <h3>AI Voice Agent</h3>
+              <span class="tag">AI &amp; Voice</span>
+            </div>
+            <p class="project-card__desc">
+              Conversational AI voice assistant capable of real-time speech recognition, context-aware task handling, and natural spoken responses for hands-free productivity.
+            </p>
+            <ul class="chip-list" aria-label="Technologies used">
+              <li class="chip chip--soft">Speech-to-Text</li>
+              <li class="chip chip--soft">LLM Agent</li>
+              <li class="chip chip--soft">Text-to-Speech</li>
+            </ul>
+            <div class="project-card__links">
+              <!-- EDIT: Replace with real Live demo and GitHub URLs -->
+              <a class="btn-primary btn-sm" href="https://your-live-demo.example.com/ai-voice-agent" target="_blank" rel="noopener noreferrer">Live</a>
+              <a class="btn-ghost btn-sm" href="https://github.com/your-username/ai-voice-agent" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="glass-card empty-state mt-4" data-filter-empty>
+          No projects matched that filter. Choose "All" to view every project.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span data-year>2026</span> Divyansh. Designed and built with plain HTML, CSS, and vanilla JavaScript.
+      </p>
+      <ul class="footer-socials" aria-label="Social links">
+        <li>
+          <a class="social-btn" href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a class="social-btn" href="https://linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a class="social-btn" href="mailto:divyansh@example.com" aria-label="Email">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top" data-back-to-top>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="js/nav.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
